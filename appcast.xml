@@ -6,6 +6,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>ProductSelector</title>
         <item>
+            <title>1.0.7</title>
+            <pubDate>Sun, 25 Oct 2026 13:15:53 +0900</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# 製品選定 Mac 1.0.7
+
+販売らくだ連携で、削除した商品の反映と、重複した製品の整理ができるようになりました。
+
+- 販売らくだで削除した商品は、次の読み込みでこのアプリからも削除します。発行済み見積の明細（型番・商品名・金額）は残り、PDFも再出力できます。読み込んだ商品台帳が空の場合は、読み込みの異常とみなして削除しません。
+- 型番は空白や全角・半角の違いを無視して照合します。販売らくだの型番が空のときや「12月1日」のような日付に化けているときは、商品名が一致する製品と結び付け、アプリ側の型番を残します。
+- 以前の読み込みで「未分類（販売らくだ）」に追加された製品に、同じ商品のアプリ側の製品があれば統合します。メーカー・カテゴリはアプリ側の値を残し、見積とカートの明細は残した製品に付け替えます。
+- 自動で判断できない重複の候補を、販売らくだ連携の画面に一覧で表示します。「統合」で1つにまとめるか、「別の商品」で一覧から外せます。
+
+macOS 14以上、Apple Silicon／Intel対応。Developer ID署名・Apple公証済みの配布です。アプリメニューの「アップデートを確認…」で更新できます。
+]]></description>
+            <enclosure url="https://github.com/haku-code/product-selector-releases/releases/download/macos-v1.0.7/ProductSelector-1.0.7-macOS-universal.zip" length="6801273" type="application/octet-stream" sparkle:edSignature="aIfU7gjFVSKd7zzfEk1N53+QBOjCnB/2Q2eTg+QgtiZDtZzwOAnIJNd2VYv7ErIg8X2fVwhrF1D8Tn1c9AvoBA=="/>
+        </item>
+        <item>
             <title>1.0.6</title>
             <pubDate>Thu, 22 Oct 2026 21:27:29 +0900</pubDate>
             <sparkle:version>7</sparkle:version>
@@ -44,28 +63,9 @@ macOS 14以上、Apple Silicon／Intel対応。Developer ID署名・Apple公証�
 ]]></description>
             <enclosure url="https://github.com/haku-code/product-selector-releases/releases/download/macos-v1.0.5/ProductSelector-1.0.5-macOS-universal.zip" length="6678875" type="application/octet-stream" sparkle:edSignature="vQlvugYoWWjNEcwU/ORn3OnBq7StUbHXmfUmllhUhUjZNA1qgmXrIZPlEcTLXAbSrqbMRmu32JA9cFl4P0y8CQ=="/>
         </item>
-        <item>
-            <title>1.0.4</title>
-            <pubDate>Sun, 18 Oct 2026 11:50:57 +0900</pubDate>
-            <sparkle:version>5</sparkle:version>
-            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# 製品選定 Mac 1.0.4
-
-見積書PDFの表示と、発行前プレビューの動作を改善しました。
-
-- PDFに日本語フォント（IPAex Gothic）を同梱し、環境によらず同じ見た目で出力します。
-- 見積書のファイル名を整理しました。顧客名の禁止文字や空白を除去し、下書きは「見積書_下書き_日付_顧客名」になります。
-- 発行前のPDFプレビューを別スレッドで生成し、入力中の引っかかりを減らしました。プレビューの再描画でぼやけたりスクロール位置が戻ったりしません。
-- 見積編集画面のタブ切り替えをなめらかにしました。
-
-macOS 14以上、Apple Silicon／Intel対応。Developer ID署名・Apple公証済みの配布です。アプリメニューの「アップデートを確認…」で更新できます。
-]]></description>
-            <enclosure url="https://github.com/haku-code/product-selector-releases/releases/download/macos-v1.0.4/ProductSelector-1.0.4-macOS-universal.zip" length="6599999" type="application/octet-stream" sparkle:edSignature="v0G5eJGTYW/A6Ns5bN91tgv0io5y8MJtJupEL5oNFrMJ9kMysDm/vncCuGRC6pqUTjaBlKcO/DqnfjNbkesoCg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: QouUvsE0kzRz5vfEpuwBCbwGnOp9V27sV+CJ4UHaT8oaplQk/8uBRqsMj4ByjjwJpd6ggrr91zoWu5vE4jVtAQ==
-length: 6138
+edSignature: 4MxtqcZFv+QzJCazKUBCozm50MCwF0BUHli+A2uoHVHoA7qy+eVTIhjmrr9dAoxC84eKSNEGdfFzpxZk4UlmAw==
+length: 6673
 -->
