@@ -6,6 +6,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>ProductSelector</title>
         <item>
+            <title>1.0.8</title>
+            <pubDate>Sun, 25 Oct 2026 13:44:18 +0900</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# 製品選定 Mac 1.0.8
+
+販売らくだの自動読み込みが速くなりました。
+
+- データファイルの変更をすぐに検知し、保存から4〜5秒ほどで読み込むようになりました（これまでは30〜60秒）。OneDriveの同期途中を読まないよう、ファイルの変化が3秒間止まってから読み込みます。
+- 変更の通知が届かない場合に備えて、60秒ごとにもファイルを確認します。
+- WindowsからOneDriveでMacに届くまでの時間は、これまでどおりOneDrive次第です。販売らくだを開いている間は、閉じるまで反映されないことがあります。
+
+macOS 14以上、Apple Silicon／Intel対応。Developer ID署名・Apple公証済みの配布です。アプリメニューの「アップデートを確認…」で更新できます。
+]]></description>
+            <enclosure url="https://github.com/haku-code/product-selector-releases/releases/download/macos-v1.0.8/ProductSelector-1.0.8-macOS-universal.zip" length="6815097" type="application/octet-stream" sparkle:edSignature="2DapNE1iuZyBUVaKbbd+omTrHPP2u/ZCiFhw/b6AzkQuA95ddmL3AGLGl2HZK4ZXhIQld/XN5yf+WVf70KnrBw=="/>
+        </item>
+        <item>
             <title>1.0.7</title>
             <pubDate>Sun, 25 Oct 2026 13:15:53 +0900</pubDate>
             <sparkle:version>8</sparkle:version>
@@ -43,29 +61,9 @@ macOS 14以上、Apple Silicon／Intel対応。Developer ID署名・Apple公証�
 ]]></description>
             <enclosure url="https://github.com/haku-code/product-selector-releases/releases/download/macos-v1.0.6/ProductSelector-1.0.6-macOS-universal.zip" length="6734937" type="application/octet-stream" sparkle:edSignature="PZ+IKhVH/SRSlH3D/bM8VuytciPKKm3BvaIyzg8Ecck/XvS+UPvYxWvesl4vXlWVrvulTbqIA3RrAscdc+AyCg=="/>
         </item>
-        <item>
-            <title>1.0.5</title>
-            <pubDate>Sun, 18 Oct 2026 13:59:07 +0900</pubDate>
-            <sparkle:version>6</sparkle:version>
-            <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# 製品選定 Mac 1.0.5
-
-販売らくだの商品台帳を読み込めるようになりました。
-
-- 製品管理の「販売らくだ」から、販売らくだのデータファイル（.HRKDATX）を選んで商品を読み込めます。型番・商品名・単位・価格・原価・メモを販売らくだの値に揃え、メーカーとカテゴリはこのアプリで設定した値を残します。
-- 販売らくだにしかない商品は、カテゴリ「未分類（販売らくだ）」に追加します。販売らくだから消えた商品は削除しません。
-- 「自動で読み込む」をオンにすると、データファイルが更新されたときに自動で読み込みます。WindowsのデータフォルダをOneDrive等でこのMacに同期して使います。
-- 販売らくだ側のデータは変更しません。初めて読み込む前に「使い方・更新」からバックアップを取ってください。
-- 読み込みには mdbtools が必要です。ターミナルで `brew install mdbtools` を実行してください。
-
-macOS 14以上、Apple Silicon／Intel対応。Developer ID署名・Apple公証済みの配布です。アプリメニューの「アップデートを確認…」で更新できます。
-]]></description>
-            <enclosure url="https://github.com/haku-code/product-selector-releases/releases/download/macos-v1.0.5/ProductSelector-1.0.5-macOS-universal.zip" length="6678875" type="application/octet-stream" sparkle:edSignature="vQlvugYoWWjNEcwU/ORn3OnBq7StUbHXmfUmllhUhUjZNA1qgmXrIZPlEcTLXAbSrqbMRmu32JA9cFl4P0y8CQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 4MxtqcZFv+QzJCazKUBCozm50MCwF0BUHli+A2uoHVHoA7qy+eVTIhjmrr9dAoxC84eKSNEGdfFzpxZk4UlmAw==
-length: 6673
+edSignature: 3yqQRWbCbDODD6WD90goEJRzA2ruYrmf9iTxSw+S4TgiS+J0+fv9bwHcGdWlPcAPMLWtG1jiBy6/23FwxYeWAQ==
+length: 6253
 -->
