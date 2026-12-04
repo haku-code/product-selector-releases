@@ -6,6 +6,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>ProductSelector</title>
         <item>
+            <title>1.0.9</title>
+            <pubDate>Fri, 04 Dec 2026 11:02:08 +0900</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# 製品選定 Mac 1.0.9
+
+iPadと製品・見積を共有できるようになりました。
+
+- 同じ社内ネットワークのiPad（「製品選定 for iPad」）から、このMacのデータを使えます。iPadで発行した見積は「Q-20261201-A001」のように端末記号つきの番号になり、Macの見積履歴に届きます。iPadはMacにつながらない間も見積を発行でき、次につながったときに送ります。
+- iPadの追加は、管理者が「使い方・更新」→「iPad連携」の「iPadを追加」から行います。両方の画面に出る6桁の番号を確かめて承認します。登録した端末の解除もここで行えます。
+- iPadがスリープやWi-Fiの切断から戻ったとき、自動でつなぎ直します。Macのスリープ復帰やネットワークの切り替えでiPadの受け付けが止まった場合も、自動で再開します。
+- iPadからの接続は初期状態で受け付けます。使わない場合は「iPad連携」でオフにできます。初回はmacOSのファイアウォールで受信の許可を求められます。
+
+**データ形式の更新について**: このバージョンを初めて起動すると、データを新しい形式に更新します。更新後のデータは1.0.8以前では開けません。更新の直前に、保存先フォルダへ `catalog-v1-backup-日時.sqlite` を自動で作成します。1.0.8に戻す場合は、アプリを終了してこのバックアップを `catalog.sqlite` として配置してください（`-wal`・`-shm` は退避してください）。複数のMacで使っている場合は、すべて同じ時期に更新してください。
+
+macOS 14以上、Apple Silicon／Intel対応。Developer ID署名・Apple公証済みの配布です。アプリメニューの「アップデートを確認…」で更新できます。
+]]></description>
+            <enclosure url="https://github.com/haku-code/product-selector-releases/releases/download/macos-v1.0.9/ProductSelector-1.0.9-macOS-universal.zip" length="7401260" type="application/octet-stream" sparkle:edSignature="k5q05HK8JmA4rGBJNngVv+Yn16GkPhoaEtJKBJwok5KrwIDsNZ4ZDLiY1m+3NBWMP78vKQM+LyhIlsY9oHxtBA=="/>
+        </item>
+        <item>
             <title>1.0.8</title>
             <pubDate>Sun, 25 Oct 2026 13:44:18 +0900</pubDate>
             <sparkle:version>9</sparkle:version>
@@ -42,28 +63,9 @@ macOS 14以上、Apple Silicon／Intel対応。Developer ID署名・Apple公証�
 ]]></description>
             <enclosure url="https://github.com/haku-code/product-selector-releases/releases/download/macos-v1.0.7/ProductSelector-1.0.7-macOS-universal.zip" length="6801273" type="application/octet-stream" sparkle:edSignature="aIfU7gjFVSKd7zzfEk1N53+QBOjCnB/2Q2eTg+QgtiZDtZzwOAnIJNd2VYv7ErIg8X2fVwhrF1D8Tn1c9AvoBA=="/>
         </item>
-        <item>
-            <title>1.0.6</title>
-            <pubDate>Thu, 22 Oct 2026 21:27:29 +0900</pubDate>
-            <sparkle:version>7</sparkle:version>
-            <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# 製品選定 Mac 1.0.6
-
-Touch ID でログインできるようになり、製品選定の一覧に定価を表示しました。
-
-- 管理概要の「このMacのログイン」で「Touch ID でログインする」をオンにすると、パスワードでログインしたときにログイン情報をこのMacのKeychainに保存します。次回からはログイン画面の「Touch ID でログイン」で入れます。Touch ID のないMacでは、Macのパスワードで本人確認します。
-- ログイン中に「現在のパスワード」を入れて、その場で保存することもできます。共用のMacでは、最後にパスワードでログインした人の情報に置き換わります。
-- パスワードが変更された・アカウントが無効になったなどで保存した情報が使えなくなったときは、自動で削除し、パスワードでのログインを案内します。
-- 製品選定の一覧に「定価（税抜／税込）」の列を追加しました。割引のない製品でも定価が見えます。BtoC・BtoB の欄には定価からの割引率を表示します。
-
-macOS 14以上、Apple Silicon／Intel対応。Developer ID署名・Apple公証済みの配布です。アプリメニューの「アップデートを確認…」で更新できます。
-]]></description>
-            <enclosure url="https://github.com/haku-code/product-selector-releases/releases/download/macos-v1.0.6/ProductSelector-1.0.6-macOS-universal.zip" length="6734937" type="application/octet-stream" sparkle:edSignature="PZ+IKhVH/SRSlH3D/bM8VuytciPKKm3BvaIyzg8Ecck/XvS+UPvYxWvesl4vXlWVrvulTbqIA3RrAscdc+AyCg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 3yqQRWbCbDODD6WD90goEJRzA2ruYrmf9iTxSw+S4TgiS+J0+fv9bwHcGdWlPcAPMLWtG1jiBy6/23FwxYeWAQ==
-length: 6253
+edSignature: gWhd7uRUvagTvY9Hb3TAJ5egt9RlEWR5d+eoquB76I/T5dxYDP8BvhiQiKXNHGbUuX+XOmncq/q7Y3I5lajGAQ==
+length: 6826
 -->
